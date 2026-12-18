@@ -432,7 +432,7 @@ Ver [LICENSE](LICENSE) para texto completo. Esta licencia exige que si ejecutas 
 
 ## 👤 Contacto
 
-Mihai Gabriel Laudoiu — mihai@laudoiu.com
+Mihai Gabriel Laudoiu — github.com/MihaiGabrielLaudoiu
 
 ---
 

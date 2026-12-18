@@ -432,7 +432,7 @@ See [LICENSE](LICENSE) for full text. This license requires that if you run a mo
 
 ## 👤 Contact
 
-Mihai Gabriel Laudoiu — mihai@laudoiu.com
+Mihai Gabriel Laudoiu — github.com/MihaiGabrielLaudoiu
 
 ---
 
