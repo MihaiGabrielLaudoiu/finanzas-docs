@@ -1,0 +1,52 @@
+# docker-compose.yml (sanitized - use with .env)
+services:
+  firefly:
+    image: fireflyiii/core:latest
+    container_name: firefly
+    environment:
+      APP_KEY: ${FIREFLY_APP_KEY}
+      DB_HOST: firefly-db
+      DB_PORT: 3306
+      DB_DATABASE: firefly
+      DB_USERNAME: firefly
+      DB_PASSWORD: ${FIREFLY_DB_PASSWORD}
+      TRUSTED_PROXIES: "**"
+    volumes:
+      - firefly_upload:/var/www/html/storage/upload
+    networks:
+      - finance-net
+    depends_on:
+      - firefly-db
+    restart: unless-stopped
+
+  firefly-db:
+    image: mariadb:10.11
+    container_name: firefly-db
+    environment:
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD}
+      MARIADB_DATABASE: firefly
+      MARIADB_USER: firefly
+      MARIADB_PASSWORD: ${FIREFLY_DB_PASSWORD}
+    volumes:
+      - firefly_db:/var/lib/mysql
+    networks:
+      - finance-net
+    restart: unless-stopped
+
+  firefly-importer:
+    image: fireflyiii/data-importer:latest
+    container_name: firefly-importer
+    environment:
+      FIREFLY_III_URL: http://firefly:80
+      FIREFLY_III_TOKEN: ${FIREFLY_API_TOKEN}
+    networks:
+      - finance-net
+    restart: unless-stopped
+
+volumes:
+  firefly_db:
+  firefly_upload:
+
+networks:
+  finance-net:
+    driver: bridge

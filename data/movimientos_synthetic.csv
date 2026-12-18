@@ -1,0 +1,24 @@
+date,amount,currency,description,category
+2024-01-15,2500.00,EUR,Salario Enero,Ingresos: Nómina
+2024-01-16,-45.30,EUR,MERCADONA,Supermercado
+2024-01-17,-12.50,EUR,Starbucks,Alimentación: Restaurantes
+2024-01-18,-65.00,EUR,REPSOL,Transporte: Combustible
+2024-01-20,-15.99,EUR,NETFLIX,Suscripciones: Streaming
+2024-01-22,-89.90,EUR,ZARA,Moda
+2024-01-25,-23.40,EUR,Metro Madrid,Transporte: Público
+2024-01-28,-150.00,EUR,Alquiler Enero,Vivienda: Alquiler
+2024-01-30,-35.00,EUR,Gimnasio,Salud: Gimnasio
+2024-02-15,2500.00,EUR,Salario Febrero,Ingresos: Nómina
+2024-02-16,-52.10,EUR,CARREFOUR,Supermercado
+2024-02-18,-18.00,EUR,Uber,Transporte: Público
+2024-02-20,-15.99,EUR,NETFLIX,Suscripciones: Streaming
+2024-02-22,-45.00,EUR,CEPSA,Transporte: Combustible
+2024-02-25,-120.00,EUR,Factura Luz,Vivienda: Servicios
+2024-02-28,-150.00,EUR,Alquiler Febrero,Vivienda: Alquiler
+2024-03-15,2500.00,EUR,Salario Marzo,Ingresos: Nómina
+2024-03-16,-48.75,EUR,LIDL,Supermercado
+2024-03-18,-22.50,EUR,Restaurante Italiano,Alimentación: Restaurantes
+2024-03-20,-15.99,EUR,NETFLIX,Suscripciones: Streaming
+2024-03-22,-55.00,EUR,SHELL,Transporte: Combustible
+2024-03-25,-30.00,EUR,Steam,Ocio: Videojuegos
+2024-03-28,-150.00,EUR,Alquiler Marzo,Vivienda: Alquiler

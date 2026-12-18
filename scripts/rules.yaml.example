@@ -1,0 +1,16 @@
+merchants:
+  - pattern: "MERCADONA|CARREFOUR|LIDL|ALDI"
+    category: "Supermercado"
+  - pattern: "REPSOL|CEPSA|SHELL|BP"
+    category: "Transporte: Combustible"
+  - pattern: "NETFLIX|SPOTIFY|DISNEY|HBO"
+    category: "Suscripciones: Streaming"
+  - pattern: "GITHUB|GITLAB|JETBRAINS|ATLASSIAN"
+    category: "Herramientas: Desarrollo"
+
+keywords:
+  "Alimentación: Restaurantes": ["restaurante", "café", "bar", "pizza", "burger"]
+  "Transporte: Público": ["metro", "bus", "renfe", "ave", "taxi", "uber"]
+  "Salud: Farmacia": ["farmacia", "farmacia"]
+  "Ocio: Videojuegos": ["steam", "epic games", "gog.com", "playstation", "xbox"]
+  "Inversión: Crypto": ["binance", "kraken", "coinbase", "bitstamp"]
