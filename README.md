@@ -385,7 +385,7 @@ networks:
 ## 🔒 Security & Privacy
 
 - **ZERO real financial data in this repo** — all CSVs, Excel files, PDFs are synthetic examples
-- **Production data stays on server** — `/home/mihai/finanzas/*.csv`, `*.xlsx`, `*.pdf` are gitignored
+- **Production data stays on server** — `/home/<user>/finanzas/*.csv`, `*.xlsx`, `*.pdf` are gitignored
 - **Secrets in `.env` only** — `FIREFLY_APP_KEY`, `FIREFLY_DB_PASSWORD`, `FIREFLY_API_TOKEN`, SMTP credentials
 - **Firefly III on isolated network** — `finance-net` bridge, no direct external access
 - **Email alerts via SMTP** — credentials only in `.env`, never in code
