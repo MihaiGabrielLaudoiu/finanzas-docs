@@ -368,20 +368,6 @@ networks:
 
 ---
 
-## 🖼 Capturas (datos sintéticos)
-
-| Informe PDF Mensual — Página 1 | Informe PDF Mensual — Página 2 |
-|:---------------------------:|:---------------------------:|
-| ![Informe Página 1](docs/screenshots/informe_page1.png) | ![Informe Página 2](docs/screenshots/informe_page2.png) |
-
-| Gasto por Categoría (Gráfico) | Presupuesto vs Real |
-|:----------------------------:|:------------------:|
-| ![Gráfico Gastos](docs/screenshots/gastos_categoria.png) | ![Presupuesto](docs/screenshots/presupuesto.png) |
-
-> Todas las capturas usan **datos sintéticos** generados para documentación. Sin transacciones reales, importes, comercios, ni números de cuenta.
-
----
-
 ## 🔒 Seguridad y Privacidad
 
 - **CERO datos financieros reales en este repo** — todos los CSVs, Excel, PDFs son ejemplos sintéticos

@@ -368,20 +368,6 @@ networks:
 
 ---
 
-## 🖼 Screenshots (synthetic data)
-
-| Monthly PDF Report — Page 1 | Monthly PDF Report — Page 2 |
-|:---------------------------:|:---------------------------:|
-| ![Report Page 1](docs/screenshots/informe_page1.png) | ![Report Page 2](docs/screenshots/informe_page2.png) |
-
-| Spending by Category (Chart) | Budget vs Actual |
-|:----------------------------:|:------------------:|
-| ![Spending Chart](docs/screenshots/gastos_categoria.png) | ![Budget](docs/screenshots/presupuesto.png) |
-
-> All screenshots use **synthetic data** generated for documentation. No real transactions, amounts, merchants, or account numbers.
-
----
-
 ## 🔒 Security & Privacy
 
 - **ZERO real financial data in this repo** — all CSVs, Excel files, PDFs are synthetic examples
