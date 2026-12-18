@@ -439,7 +439,7 @@ Mihai Gabriel Laudoiu — mihai@laudoiu.com
 ## 📅 Origen
 
 - **Inicio:** Octubre 2024
-- **Servidor:** 192.168.0.250 (home lab)
+- **Servidor:** 192.0.2.10 (home lab)
 - **Estado:** Corriendo en producción (automatización mensual via systemd timers)
 - **Datos:** Extractos reales 2024-2026 (NO en este repo)
 
